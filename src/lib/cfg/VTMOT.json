@@ -1,0 +1,10 @@
+{
+    "root": "/home/lex/TB/VTMOT-UAV",
+    "train": {
+        "VTMOT_train": "/home/lex/TB/VTMOT-UAV/vtmot.train.txt"
+    },
+    "test_emb": "",
+    "test": {
+        "VTMOT_test": "/home/lex/TB/VTMOT-UAV/vtmot.train.txt"
+    }
+}

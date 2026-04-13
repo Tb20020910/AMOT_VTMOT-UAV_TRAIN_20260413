@@ -1,0 +1,26 @@
+nohup: 忽略输入
+Using tensorboardX
+Fix size testing.
+training chunk_sizes: [8]
+The output will be saved to  /home/lex/TB/AMOT-main/AMOT-main/src/lib/../../exp/mot/my_first_train
+opt.gpus:  [0]
+epoch: 30
+Setting up data...
+Dataset root: /home/lex/TB/VTMOT-UAV
+Total 110288 image files in VTMOT_train dataset.
+dataset summary
+OrderedDict([('VTMOT_train', defaultdict(<class 'int'>, {0: 101.0, 1: 81.0}))])
+Total 101 IDs of pedestrian
+Total 81 IDs of people
+Start index of dataset VTMOT_train class 0 is 0
+Start index of dataset VTMOT_train class 1 is 0
+num_classes: 10
+heads:  {'hm': 10, 'wh': 2, 'id': 128, 'reg': 2}
+opt:
+ Namespace(K=200, arch='dla_34', batch_size=8, cat_spec_wh=False, chunk_sizes=[8], conf_thres=0.4, data_cfg='/home/lex/TB/AMOT-main/AMOT-main/src/lib/cfg/VTMOT.json', data_dir='/home/lex/TB/VTMOT-UAV', dataset='jde', debug_dir='/home/lex/TB/AMOT-main/AMOT-main/src/lib/../../exp/mot/my_first_train/debug', dense_wh=False, det_thres=0.3, down_ratio=4, exp_dir='/home/lex/TB/AMOT-main/AMOT-main/src/lib/../../exp/mot', exp_id='my_first_train', fix_res=True, gen_scale=True, gpus=[0], gpus_str='0', head_conv=256, heads={'hm': 10, 'wh': 2, 'id': 128, 'reg': 2}, hide_data_time=False, hm_weight=1, id_loss='ce', id_weight=1, input_h=1088, input_img='/users/duanyou/c5/all_pretrain/test.txt', input_mode='video', input_res=1088, input_video='../videos/uav_339.mp4', input_w=608, input_wh=(1088, 608), is_debug=False, keep_res=False, load_model='/home/lex/TB/AMOT-main/AMOT-main/weights/visdrone.pth', local_rank=1, lr=0.0001, lr_step=[10, 20], master_batch_size=8, mean=None, metric='loss', min_box_area=100, mse_loss=False, nID_dict=defaultdict(<class 'int'>, {0: 101, 1: 81}), nms_thres=0.4, norm_wh=False, not_cuda_benchmark=False, not_prefetch_test=False, not_reg_offset=False, num_classes=10, num_epochs=30, num_iters=-1, num_stacks=1, num_workers=8, off_weight=1, output_format='video', output_h=272, output_res=272, output_root='../results', output_w=152, pad=31, print_iter=0, reg_loss='l1', reg_offset=True, reid_cls_ids='0,1,2,3,4,5,6,7,8,9', reid_dim=128, resume=False, root_dir='/home/lex/TB/AMOT-main/AMOT-main/src/lib/../..', save_all=False, save_dir='/home/lex/TB/AMOT-main/AMOT-main/src/lib/../../exp/mot/my_first_train', save_dir_result='Lun_6_test_track_try', seed=317, seg_feat_channel=8, std=None, task='mot', test=False, test_uavdt=False, test_visdrone=True, track_buffer=30, trainval=False, tri=False, val_intervals=5, vis_thresh=0.5, wh_weight=0.1)
+opt.gpus_str:  0
+Creating model...
+loaded /home/lex/TB/AMOT-main/AMOT-main/weights/visdrone.pth, epoch 30
+Starting training...
+Drop LR to 1e-05
+Drop LR to 1.0000000000000002e-06
